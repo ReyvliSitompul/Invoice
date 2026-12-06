@@ -1,0 +1,94 @@
+# 🧾 BillFlow Pro - Aplikasi Invoice UMKM
+
+![BillFlow Pro](https://img.shields.io/badge/version-1.0.0-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Mobile-lightgrey)
+
+**BillFlow Pro** adalah aplikasi invoice profesional berbasis **PWA (Progressive Web App)** yang dirancang khusus untuk UMKM. Aplikasi ini memungkinkan Anda mengelola customer, produk, dan membuat invoice dengan mudah - **tanpa perlu server atau koneksi internet**.
+
+---
+
+## 📱 **Fitur Lengkap**
+
+### 1. 🏠 **Dashboard**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Total Invoice | Menampilkan jumlah seluruh invoice yang telah dibuat |
+| Total Pendapatan | Menampilkan total pendapatan dari semua invoice |
+| Rata-rata Invoice | Menghitung rata-rata nilai per invoice |
+| Total Piutang | Menampilkan total invoice yang belum lunas |
+| Profil Usaha | Menampilkan dan mengedit data profil toko/usaha |
+| Invoice Terakhir | Menampilkan 5 invoice terakhir untuk akses cepat |
+
+### 2. 👥 **Manajemen Customer**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Lihat Daftar Customer | Menampilkan semua customer yang terdaftar |
+| Edit Customer | Mengubah data customer (nama, telepon, alamat) |
+| Hapus Customer | Menghapus data customer dari sistem |
+| Auto-save Customer | Customer otomatis tersimpan saat membuat invoice baru |
+
+### 3. 📦 **Manajemen Produk**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Tambah Produk | Menambahkan produk baru dengan nama dan harga |
+| Edit Produk | Mengubah data produk yang sudah ada |
+| Hapus Produk | Menghapus produk dari daftar |
+| List Produk | Menampilkan semua produk dengan harga |
+
+### 4. 🧾 **Manajemen Invoice**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Buat Invoice Baru | Membuat invoice dengan input customer dan produk |
+| Input Customer | Nama customer (auto-detect existing), telepon, alamat |
+| Tambah Item | Menambahkan produk ke invoice dengan quantity |
+| Catatan Invoice | Menambahkan catatan khusus untuk customer |
+| Filter Invoice | Filter berdasarkan status (Semua/Lunas/Belum) |
+| Cari Invoice | Mencari invoice berdasarkan nama customer atau ID |
+| Detail Invoice | Melihat detail lengkap invoice |
+| Tandai Lunas | Mengubah status invoice menjadi lunas/belum |
+| Hapus Invoice | Menghapus invoice dari sistem |
+| Export PDF | Mengekspor invoice ke file PDF profesional |
+
+### 5. 🎨 **Tampilan & Pengalaman**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Dark Mode | Toggle tema gelap/terang (tersimpan otomatis) |
+| Responsive Design | Mendukung Desktop, Tablet, dan HP |
+| Sidebar Navigation | Navigasi menu yang intuitif |
+| Mobile Hamburger Menu | Navigasi yang nyaman di HP |
+| Toast Notification | Notifikasi interaktif untuk setiap aksi |
+| Animasi Halus | Transisi dan animasi yang profesional |
+
+### 6. 💾 **Data Management**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Backup Data | Mengekspor semua data ke file JSON |
+| Restore Data | Mengimpor data dari file JSON backup |
+| Auto-save | Semua data otomatis tersimpan di localStorage |
+| Offline Ready | Bekerja tanpa koneksi internet |
+
+### 7. 📲 **PWA Support**
+| Fitur | Deskripsi |
+|-------|-----------|
+| Install ke Home Screen | Bisa diinstall seperti aplikasi native di HP |
+| Offline Access | Bisa diakses tanpa internet setelah diinstall |
+| Native-like Experience | Tampilan dan interaksi seperti aplikasi mobile |
+
+---
+
+## 🛠️ **Teknologi yang Digunakan**
+
+| Teknologi | Kegunaan |
+|-----------|----------|
+| **HTML5** | Struktur aplikasi |
+| **CSS3** | Styling dan animasi |
+| **JavaScript (Vanilla)** | Logika aplikasi dan interaktivitas |
+| **LocalStorage** | Penyimpanan data offline |
+| **html2pdf.js** | Export invoice ke PDF |
+| **Font Awesome** | Icon dan visual |
+| **PWA** | Installasi ke home screen |
+
+---
+
+## 📂 **Struktur Aplikasi**
